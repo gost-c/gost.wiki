@@ -1,0 +1,1 @@
+- [home](https://github.com/gost-c/gost/wiki)
