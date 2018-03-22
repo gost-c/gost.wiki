@@ -1,1 +1,2 @@
-- [home](https://github.com/gost-c/gost/wiki)
+- Home
+  - [home](https://github.com/gost-c/gost/wiki)
